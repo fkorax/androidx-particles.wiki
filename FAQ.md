@@ -1,10 +1,10 @@
 # Frequently Asked Questions
 
-### Why are my particles always shown in the top left corner?
+### My particles are always shown in the top left corner, what is going on?
 
 It is due to how Android works.
 
-For the particle system to work fine, the Views must be already measured when it is created by `emit()` or `oneShot()`.
+For the particle system to function correctly, the Views must be already measured when it is created by `emit()` or `oneShot()`.
 Inside `onCreate()` or `onStart()`, the Views are not yet measured, just created.
 A `ViewTreeObserver` can be used to observe when the layout has been measured.
 
