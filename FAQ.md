@@ -17,7 +17,7 @@ if (viewTreeObserver.isAlive()) {
             // Remove the layout listener if you only want to shoot/emit once
             view.getViewTreeObserver().removeOnGlobalLayoutListener(this);
             
-            // START PARTICLE SYSTEM HERE:
+            // START ANY PARTICLE SYSTEMS HERE:
             // ...
         }
     });
