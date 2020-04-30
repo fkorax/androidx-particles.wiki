@@ -6,6 +6,7 @@ It is due to how Android works.
 
 For the particle system to function correctly, it's anchor view must already be measured when it is created by `ParticleSystem.emit()` or `ParticleSystem.oneShot()`.
 Inside `onCreate()` or `onStart()`, the views are not yet measured, meaning that while instances of `ParticleSystem` can be created by those methods, calling `emit()` or `oneShot()` from inside them will cause the particle system to always appear in the top left corner.  
+
 To fix this issue, a [`ViewTreeObserver`][ViewTreeObserver] can be used to start the particle system when the layout has been measured:
 ```java
 ViewTreeObserver viewTreeObserver = view.getViewTreeObserver();
