@@ -1,4 +1,4 @@
-# Frequently Asked Questions
+## Frequently Asked Questions
 
 ### My particles are always shown in the top left corner, what is going on?
 
