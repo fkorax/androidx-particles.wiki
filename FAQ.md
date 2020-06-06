@@ -24,6 +24,6 @@ if (viewTreeObserver.isAlive()) {
 }
 ```
 
-This is a standard issue on Android, for further information check out [this question](http://stackoverflow.com/questions/3779173/determining-the-size-of-an-android-view-at-runtime) on Stack Overflow or [Leonids issue #22](https://github.com/plattysoft/Leonids/issues/22).
+This is a standard issue on Android; for further information check out [this question](http://stackoverflow.com/questions/3779173/determining-the-size-of-an-android-view-at-runtime) on Stack Overflow or [Leonids issue #22](https://github.com/plattysoft/Leonids/issues/22).
 
-[ViewTreeObserver]: https://developer.android.com/reference/kotlin/android/view/ViewTreeObserver
+[ViewTreeObserver]: https://developer.android.com/reference/android/view/ViewTreeObserver
