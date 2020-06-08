@@ -15,6 +15,8 @@
 
 All constructors use the activity, the maximum number of particles and the time to live. The difference is in how the image for the particles is specified. 
 
+#### Single-Image Constructors
+
 Supported drawables are: [`BitmapDrawable`][BitmapDrawable] and [`AnimationDrawable`][AnimationDrawable]
 
 * `ParticleSystem(Activity a, int maxParticles, int drawableResId, long timeToLive)`
