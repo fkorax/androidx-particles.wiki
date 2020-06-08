@@ -22,16 +22,25 @@ Supported drawables are: [`BitmapDrawable`](https://developer.android.com/refere
 * `ParticleSystem(Activity a, int maxParticles, Bitmap bitmap, long timeToLive)`
 * `ParticleSystem(Activity a, int maxParticles, AnimationDrawable animation, long timeToLive)`
 
-There are also constructors that receive a view ID to use as the parent so you can put the particle system on the background (or between any two views)
+There are also constructors that receive a view ID to use as the parent so you can put the particle system on the background (or between any two views).
 
 * `ParticleSystem(Activity a, int maxParticles, int drawableResId, long timeToLive, int parentViewId)`
 * `ParticleSystem(Activity a, int maxParticles, Drawable drawable, long timeToLive, int parentViewId)`
 * `ParticleSystem(Activity a, int maxParticles, Bitmap bitmap, long timeToLive, int parentViewId)`
 * `ParticleSystem(Activity a, int maxParticles, AnimationDrawable animation, long timeToLive, int parentViewId)`
 
-And another constructor that receives a parent `ViewGroup` and `Drawable` for use in places where it is not practical to pass a reference to an `Activity`
+And another constructor that receives a parent `ViewGroup` and `Drawable` for use in places where it is not practical to pass a reference to an `Activity`.
 
 * `ParticleSystem(ViewGroup parentView, int maxParticles, Drawable drawable, long timeToLive)`
+
+#### [Version 1.4] Experimental `Bitmap[]` Array Constructors
+
+With version 1.4 (currently in development), a single particle system can use multiple bitmaps.  
+The new constructors allow a `Bitmap[]` array to be passed as drawable parameter. The bitmaps are randomly assigned to particles.
+
+* `ParticleSystem(Activity a, int maxParticles, Bitmap[] bitmaps, long timeToLive)`
+* `ParticleSystem(Activity a, int maxParticles, Bitmap[] bitmaps, long timeToLive, int parentViewId)`
+* `ParticleSystem(ViewGroup parentView, int maxParticles, Bitmap[] bitmaps, long timeToLive)`
 
 ### Configuration
 
@@ -68,7 +77,7 @@ Make one shot from the anchor view using the number of particles specified, with
 
 ### Emitters
 
-Emits the number of particles per second from the emitter. If `emittingTime` is set, the emitter stops after that time, otherwise it is continuous.
+Emits the specified number of particles per second from the emitter. If `emittingTime` is set, the emitter stops after that time, otherwise particles are emitted continuously. Emission can be stopped manually by calling `stopEmitting()` or `cancel()`. 
 
 #### Basic emitters
 * `emit(View emitter, int particlesPerSecond)`
