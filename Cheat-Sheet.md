@@ -9,7 +9,7 @@
 
 ## Available Methods
 
-List of the methods available on the class `ParticleSystem`.
+> List of the methods available on the class **`ParticleSystem`**
 
 ### Constructors
 
