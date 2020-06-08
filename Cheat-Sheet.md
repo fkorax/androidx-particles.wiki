@@ -33,10 +33,10 @@ And another constructor that receives a parent `ViewGroup` and `Drawable` for us
 
 * `ParticleSystem(ViewGroup parentView, int maxParticles, Drawable drawable, long timeToLive)`
 
-#### [Version 1.4] Experimental `Bitmap[]` Array Constructors
+#### `Version 1.4` Multiple-Image Constructors
 
 With version 1.4 (currently in development), a single particle system can use more than one image.  
-The new constructors allow a `Bitmap[]` array to be passed as image parameter (individual bitmaps are randomly assigned to particles).
+The new constructors allow a `Bitmap[]` array to be passed as image parameter (the bitmaps are randomly assigned to particles).
 
 * `ParticleSystem(Activity a, int maxParticles, Bitmap[] bitmaps, long timeToLive)`
 * `ParticleSystem(Activity a, int maxParticles, Bitmap[] bitmaps, long timeToLive, int parentViewId)`
