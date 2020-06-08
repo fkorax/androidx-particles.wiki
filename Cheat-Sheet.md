@@ -15,7 +15,7 @@
 
 All constructors use the activity, the maximum number of particles and the time to live. The difference is in how the image for the particles is specified. 
 
-Supported drawables are: [`BitmapDrawable`](https://developer.android.com/reference/android/graphics/drawable/BitmapDrawable) and [`AnimationDrawable`](https://developer.android.com/reference/android/graphics/drawable/AnimationDrawable).
+Supported drawables are: [`BitmapDrawable`][BitmapDrawable] and [`AnimationDrawable`][AnimationDrawable]
 
 * `ParticleSystem(Activity a, int maxParticles, int drawableResId, long timeToLive)`
 * `ParticleSystem(Activity a, int maxParticles, Drawable drawable, long timeToLive)`
@@ -29,7 +29,7 @@ There are also constructors that receive a view ID to use as the parent so you c
 * `ParticleSystem(Activity a, int maxParticles, Bitmap bitmap, long timeToLive, int parentViewId)`
 * `ParticleSystem(Activity a, int maxParticles, AnimationDrawable animation, long timeToLive, int parentViewId)`
 
-And another constructor that receives a parent `ViewGroup` and `Drawable` for use in places where it is not practical to pass a reference to an `Activity`.
+And another constructor that receives a parent [`ViewGroup`][ViewGroup] and [`Drawable`][Drawable] for use in places where it is not practical to pass a reference to an [`Activity`][Activity].
 
 * `ParticleSystem(ViewGroup parentView, int maxParticles, Drawable drawable, long timeToLive)`
 
@@ -97,4 +97,9 @@ Emits the specified number of particles per second from the emitter. If `emittin
 * `stopEmitting()` Stops the emission of new particles, but the active ones are updated.
 * `cancel()` Stops the emission of new particles and cancels the active ones.
 
+[BitmapDrawable]: https://developer.android.com/reference/android/graphics/drawable/BitmapDrawable
+[AnimationDrawable]: https://developer.android.com/reference/android/graphics/drawable/AnimationDrawable
+[Drawable]: https://developer.android.com/reference/android/graphics/drawable/Drawable
+[ViewGroup]: https://developer.android.com/reference/android/view/ViewGroup
+[Activity]: https://developer.android.com/reference/android/app/Activity
 [Interpolator]: https://developer.android.com/reference/android/view/animation/Interpolator
