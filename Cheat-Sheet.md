@@ -77,7 +77,8 @@ Make one shot from the anchor view using the number of particles specified, with
 
 ### Emitters
 
-Emits the specified number of particles per second from the emitter. If `emittingTime` is set, the emitter stops after that time, otherwise particles are emitted continuously. Emission can be stopped manually by calling `stopEmitting()` or `cancel()`. 
+Emits the specified number of particles per second from the emitter. If `emittingTime` is set, the emitter stops after that time, otherwise particles are emitted continuously.  
+The emitter can be stopped manually by calling `stopEmitting()` or `cancel()`.
 
 #### Basic emitters
 * `emit(View emitter, int particlesPerSecond)`
