@@ -8,6 +8,7 @@ For the particle system to function correctly, it's anchor view must already be 
 Inside `onCreate()` or `onStart()`, the views are not yet measured, meaning that while instances of `ParticleSystem` can be created by those methods, calling `emit()` or `oneShot()` from inside them will cause the particle system to always appear in the top left corner.  
 
 To fix this issue, a [`ViewTreeObserver`][ViewTreeObserver] can be used to start the particle system when the layout has been measured:
+####  Java
 ```java
 ViewTreeObserver viewTreeObserver = view.getViewTreeObserver();
 if (viewTreeObserver.isAlive()) {
@@ -21,6 +22,21 @@ if (viewTreeObserver.isAlive()) {
             // ...
         }
     });
+}
+```
+#### Kotlin
+```kotlin
+val viewTreeObserver = view.viewTreeObserver
+if (viewTreeObserver.isAlive) {
+    viewTreeObserver.addOnGlobalLayoutListener(object : OnGlobalLayoutListener {
+        override fun onGlobalLayout() {
+            // Remove the layout listener if you only want to shoot/emit once
+            view.viewTreeObserver.removeOnGlobalLayoutListener(this)
+
+            // START PARTICLE SYSTEMS HERE:
+            // ...
+        }
+    })
 }
 ```
 
